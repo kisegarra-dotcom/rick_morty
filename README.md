@@ -1,30 +1,22 @@
-# Consumo de API REST en Angular e Ionic — The Rick and Morty API
+# Aplicación Móvil - Rick & Morty API
 
-Aplicación móvil híbrida desarrollada con **Ionic** y **Angular** que consume la API pública de *Rick and Morty* para mostrar un listado paginado de personajes, filtrado en tiempo real por nombre y una vista detallada de cada personaje.
+Aplicación móvil desarrollada con **Angular** e **Ionic** que consume datos de una API REST pública para listar y visualizar el detalle de personajes.
 
-- **Aplicación desplegada en vivo:** https://hxvega-ux.github.io/rick-morty-ionic/characters
+## API Utilizada
+* **Nombre:** The Rick and Morty API
+* **URL:** https://rickandmortyapi.com/api
+* **Descripción:** Permite consultar información paginada y filtrada sobre personajes, ubicaciones y episodios de la serie.
 
-## API Seleccionada
-- **Nombre:** The Rick and Morty API
+## Arquitectura del Proyecto
+* `src/app/models/` — Interfaces TypeScript para el tipado de las respuestas de la API.
+* `src/app/services/` — Servicios HTTP encargados de realizar las peticiones `GET` a la API.
+* `src/app/pages/` — Vistas de navegación (listado general de personajes con buscador y vista de detalle).
 
+## Requisitos Previos
+* [Node.js](https://nodejs.org/) instalado
+* Ionic CLI instalado globalmente (`npm install -g @ionic/cli`)
 
-## Estructura del Proyecto
-- `src/app/models/character.model.ts`: Interfaces TypeScript (`ApiInfo`, `ApiResponse`, `Character`) para el tipado estricto de las respuestas JSON.
-- `src/app/services/rick-morty.ts`: Servicio Angular que gestiona las peticiones HTTP (`GET`) con `HttpClient` y `HttpParams`.
-- `src/app/pages/characters/`: Vista principal con listado (`ion-list`), barra de búsqueda (`ion-searchbar`) y desplazamiento infinito (`ion-infinite-scroll`).
-- `src/app/pages/character-detail/`: Vista de detalle dinámico por parámetro `:id` con `ion-card`.
-
-## Pasos para Ejecutar el Proyecto
+## Cómo ejecutar el proyecto
 1. Clonar el repositorio:
    ```bash
-   git clone https://github.com/hxvega-ux/rick-morty-ionic
-   ```
-2. Entrar a la carpeta del proyecto e instalar dependencias:
-   ```bash
-   cd rick-morty-app
-   npm install
-   ```
-3. Iniciar el servidor de desarrollo:
-   ```bash
-   ionic serve
-   ```
+   git clone [https://github.com/kisegarra-dotcom/rick_morty.git](https://github.com/kisegarra-dotcom/rick_morty.git)
